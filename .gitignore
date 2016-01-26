@@ -1,2 +1,4 @@
 vendor/pkg
 runc
+config.bat
+node_modules
